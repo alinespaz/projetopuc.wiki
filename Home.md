@@ -1,0 +1,1 @@
+Dados extraídos de: https://www.tse.jus.br/eleicoes/estatisticas/estatisticas-eleitorais
