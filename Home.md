@@ -1,1 +1,1 @@
-Dados extraídos de: https://www.tse.jus.br/eleicoes/estatisticas/estatisticas-eleitorais
+Dados extraídos de: https://www.kaggle.com/datasets/abecklas/fifa-world-cup?resource=download
